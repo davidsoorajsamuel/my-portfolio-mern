@@ -26,7 +26,7 @@ export const projects = [
     title: "Personal Portfolio",
     description: "The website you're currently looking at! Built with React.",
     tech: ["React","HTML","CSS","JavaScript"],
-    github: "https://github.com/davidsoorajsamuel/project-repo",
+    github: "https://github.com/davidsoorajsamuel/my-portfolio-mern",
   },
 ];
 
