@@ -14,7 +14,7 @@ function Hero() {
           <a href="#projects" className="button">
             See my work
           </a>
-          <a href={`mailto:${contact.email}`} className="text-link">
+          <a href={`https://mail.google.com/mail/?view=cm&fs=1&to=davidsoorajsamuel@gmail.com`} target="_blank"className="text-link">
             Email me →
           </a>
         </div>
